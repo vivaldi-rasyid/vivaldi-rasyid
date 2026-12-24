@@ -8,6 +8,7 @@
 <p align="center">I'm Vivaldi Rasyid. I build web apps from the database up to the buttons. Sepuh, Ketuk, Talang and Rangkap are online, and each opens a demo without an account.</p>
 
 <p align="center">
+<a href="https://vivaldiporto.vercel.app/en/"><img src="badges/portfolio.svg" height="44" alt="Portfolio: my projects as books you can throw and open"></a>
 <a href="https://www.linkedin.com/in/mvivaldirasyid/"><img src="badges/linkedin.svg" height="44" alt="LinkedIn"></a>
 <a href="https://www.instagram.com/vivaldrasyd"><img src="badges/instagram.svg" height="44" alt="Instagram"></a>
 </p>
