@@ -1,14 +1,20 @@
-# Halo semua! 
+# Halo, I'm Vivaldi Rasyid
 
-Perkenalkan nama saya **Vivaldi Rasyid**.<br>
+I build web apps from the database up to the buttons. Ketuk and Talang are online, and both open a demo without an account.
 
-Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin](https://www.linkedin.com/in/mvivaldirasyid/)ku ya.
+You can reach me on [LinkedIn](https://www.linkedin.com/in/mvivaldirasyid/).
 
-<p align="left">
-<a href="https://github.com/vivaldi-rasyid">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=vivaldi-rasyid&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&cache_seconds=1"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=vivaldi-rasyid&layout=compact&theme=algolia&cache_seconds=1"/>
-</a>
+<p>
+<a href="https://ketukporto.vercel.app"><img src="posters/ketuk.svg" width="49%" alt="Ketuk finds local shops whose website is broken. Opens the live demo."></a>
+<a href="https://talangporto.vercel.app"><img src="posters/talang.svg" width="49%" alt="Talang splits every payment as it lands: tax, wages, yours. Opens the live demo."></a>
+<a href="https://github.com/vivaldi-rasyid/myruang"><img src="posters/myruang.svg" width="49%" alt="MyRuang finds an empty room on campus. Opens the code."></a>
+<a href="https://github.com/vivaldi-rasyid/Samurai"><img src="posters/samurai.svg" width="49%" alt="Samurai cuts long videos into short clips. Opens the code."></a>
 </p>
 
+**Ketuk** ([demo](https://ketukporto.vercel.app), [code](https://github.com/vivaldi-rasyid/ketuk)) checks the websites of local businesses and shows which ones are broken, with proof. A team can then win the job and deliver the repair together. Next.js, TypeScript, libSQL.
 
+**Talang** ([demo](https://talangporto.vercel.app), [code](https://github.com/vivaldi-rasyid/talang)) does invoices and crew pay for small trade businesses, on a double-entry ledger. One of its tests sends the same payment ten times at once and expects it to count once. MongoDB, Express, React, Node.js, Docker.
+
+**MyRuang** ([code](https://github.com/vivaldi-rasyid/myruang)) is a university course project. Students find and book free rooms at Telkom University in a Flutter app, and admins manage the rooms in a React dashboard. Flutter, Fastify, PostgreSQL, React.
+
+**Samurai** ([code](https://github.com/vivaldi-rasyid/Samurai)) turns long videos into short clips with captions. It is based on [Cheat Clip PRO](https://github.com/galihjuansaputra/cheat-clip-pro) by Johansa Juansaputra. My part is the redesigned interface and the option to add an outro video.
