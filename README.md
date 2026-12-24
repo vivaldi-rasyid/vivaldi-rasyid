@@ -16,7 +16,7 @@ You can reach me on [LinkedIn](https://www.linkedin.com/in/mvivaldirasyid/).
 
 **Talang** ([demo](https://talangporto.vercel.app), [code](https://github.com/vivaldi-rasyid/talang)) does invoices and crew pay for small trade businesses, on a double-entry ledger. One of its tests sends the same payment ten times at once and expects it to count once. MongoDB, Express, React, Node.js, Docker.
 
-**Rangkap** ([demo](https://rangkapporto.vercel.app), [code](https://github.com/vivaldi-rasyid/rangkap)) does the chores, the money and the shared bills of a home on one pad. You write a job once, and when it's done, what it cost and who owes whom are filled in too. One of its tests plays out random house life and checks after every step that the balances still add up. SvelteKit, TypeScript, PostgreSQL.
+**Rangkap** ([demo](https://rangkapporto.vercel.app), [code](https://github.com/vivaldi-rasyid/rangkap)) does the chores, the money and the shared bills of a home on one pad. You write a job once, and when it's done, what it cost and who owes whom are filled in too. It speaks Indonesian and English. One of its tests plays out random house life and checks after every step that the balances still add up. SvelteKit, TypeScript, PostgreSQL.
 
 **MyRuang** ([code](https://github.com/vivaldi-rasyid/myruang)) is a university course project. Students find and book free rooms at Telkom University in a Flutter app, and admins manage the rooms in a React dashboard. Flutter, Fastify, PostgreSQL, React.
 
