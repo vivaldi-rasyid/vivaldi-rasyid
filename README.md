@@ -1,8 +1,16 @@
-# Halo, I'm Vivaldi Rasyid
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="posters/header-dark.svg">
+<img src="posters/header-light.svg" height="180" alt="Hi !">
+</picture>
+</p>
 
-I build web apps from the database up to the buttons. Ketuk, Talang and Rangkap are online, and each opens a demo without an account.
+<p align="center">I'm Vivaldi Rasyid. I build web apps from the database up to the buttons. Ketuk, Talang and Rangkap are online, and each opens a demo without an account.</p>
 
-You can reach me on [LinkedIn](https://www.linkedin.com/in/mvivaldirasyid/).
+<p align="center">
+<a href="https://www.linkedin.com/in/mvivaldirasyid/"><img src="badges/linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/vivaldrasyd"><img src="badges/instagram.svg" height="44" alt="Instagram"></a>
+</p>
 
 <p>
 <a href="https://ketukporto.vercel.app"><img src="posters/ketuk.svg" width="49%" alt="Ketuk finds local shops whose website is broken. Opens the live demo."></a>
@@ -21,3 +29,53 @@ You can reach me on [LinkedIn](https://www.linkedin.com/in/mvivaldirasyid/).
 **MyRuang** ([code](https://github.com/vivaldi-rasyid/myruang)) is a university course project. Students find and book free rooms at Telkom University in a Flutter app, and admins manage the rooms in a React dashboard. Flutter, Fastify, PostgreSQL, React.
 
 **Samurai** ([code](https://github.com/vivaldi-rasyid/Samurai)) turns long videos into short clips with captions. It is based on [Cheat Clip PRO](https://github.com/galihjuansaputra/cheat-clip-pro) by Johansa Juansaputra. My part is the redesigned interface and the option to add an outro video.
+
+## Tech stack
+
+Each badge opens a project where I used it.
+
+### Languages
+
+<p>
+<a href="https://github.com/vivaldi-rasyid/rangkap"><img src="badges/typescript.svg" height="44" alt="TypeScript, used in Rangkap"></a>
+<a href="https://github.com/vivaldi-rasyid/Web-Intermediate"><img src="badges/javascript.svg" height="44" alt="JavaScript, used in a Dicoding course project"></a>
+<a href="https://github.com/vivaldi-rasyid/myruang/tree/main/mobile"><img src="badges/dart.svg" height="44" alt="Dart, used in MyRuang"></a>
+<a href="https://github.com/vivaldi-rasyid/SimpleFund-Tugas-Besar-Alpro-2"><img src="badges/go.svg" height="44" alt="Go, used in SimpleFund, a course project"></a>
+<a href="https://github.com/vivaldi-rasyid/Tubes-STD-Restoran"><img src="badges/cpp.svg" height="44" alt="C++, used in a course project in a team of two"></a>
+<a href="https://github.com/vivaldi-rasyid/Simple-To-do-list-Webapp"><img src="badges/python.svg" height="44" alt="Python, used in a to-do web app"></a>
+</p>
+
+### Web and mobile
+
+<p>
+<a href="https://github.com/vivaldi-rasyid/talang"><img src="badges/react.svg" height="44" alt="React, used in Talang"></a>
+<a href="https://github.com/vivaldi-rasyid/ketuk"><img src="badges/nextjs.svg" height="44" alt="Next.js, used in Ketuk"></a>
+<a href="https://github.com/vivaldi-rasyid/rangkap"><img src="badges/sveltekit.svg" height="44" alt="SvelteKit, used in Rangkap"></a>
+<a href="https://github.com/vivaldi-rasyid/myruang/tree/main/admin"><img src="badges/tailwind.svg" height="44" alt="Tailwind CSS, used in the MyRuang dashboard"></a>
+<a href="https://github.com/vivaldi-rasyid/myruang/tree/main/mobile"><img src="badges/flutter.svg" height="44" alt="Flutter, used in the MyRuang app"></a>
+</p>
+
+### Server
+
+<p>
+<a href="https://github.com/vivaldi-rasyid/talang"><img src="badges/nodejs.svg" height="44" alt="Node.js, used in Talang"></a>
+<a href="https://github.com/vivaldi-rasyid/talang"><img src="badges/express.svg" height="44" alt="Express, used in Talang"></a>
+<a href="https://github.com/vivaldi-rasyid/myruang/tree/main/backend"><img src="badges/fastify.svg" height="44" alt="Fastify, used in MyRuang"></a>
+<a href="https://github.com/vivaldi-rasyid/myruang/tree/main/backend"><img src="badges/prisma.svg" height="44" alt="Prisma, used in MyRuang"></a>
+<a href="https://github.com/vivaldi-rasyid/myruang/tree/main/backend"><img src="badges/socketio.svg" height="44" alt="Socket.IO, used in MyRuang"></a>
+</p>
+
+### Databases
+
+<p>
+<a href="https://github.com/vivaldi-rasyid/rangkap"><img src="badges/postgresql.svg" height="44" alt="PostgreSQL, used in Rangkap"></a>
+<a href="https://github.com/vivaldi-rasyid/talang"><img src="badges/mongodb.svg" height="44" alt="MongoDB, used in Talang"></a>
+<a href="https://github.com/vivaldi-rasyid/ketuk"><img src="badges/sqlite.svg" height="44" alt="SQLite, used in Ketuk"></a>
+</p>
+
+### Tools
+
+<p>
+<a href="https://github.com/vivaldi-rasyid/talang"><img src="badges/docker.svg" height="44" alt="Docker, used in Talang"></a>
+<a href="https://github.com/vivaldi-rasyid/talang/actions"><img src="badges/actions.svg" height="44" alt="GitHub Actions, used in Talang"></a>
+</p>
