@@ -20,6 +20,7 @@
 <a href="https://rangkapporto.vercel.app"><img src="posters/rangkap.svg" width="98.5%" alt="Rangkap writes chores, money and shared bills in one go: one tick fills in all three sheets. Opens the live demo."></a>
 <a href="https://github.com/vivaldi-rasyid/myruang"><img src="posters/myruang.svg" width="49%" alt="MyRuang finds an empty room on campus. Opens the code."></a>
 <a href="https://github.com/vivaldi-rasyid/Samurai"><img src="posters/samurai.svg" width="49%" alt="Samurai cuts long videos into short clips. Opens the code."></a>
+<a href="https://github.com/vivaldi-rasyid/takar"><img src="posters/takar.svg" width="98.5%" alt="Takar shows a cafe what is left of the day after supplies, wages and other costs. Opens the code."></a>
 </p>
 
 **Sepuh** ([demo](https://sepuhporto.vercel.app), [code](https://github.com/vivaldi-rasyid/sepuh)) keeps the monthly health checks of older people in a neighbourhood. Volunteers can write down a check without signal, and older people can fill in their own page. The database itself decides who may see whose record, and it writes down every time staff open one. The idea comes from community service I did in Cipamokolan, Bandung. It is not an official site, and everybody in it is made up. It speaks Indonesian and English. Vue, TypeScript, Python, FastAPI, PostgreSQL.
@@ -34,6 +35,8 @@
 
 **Samurai** ([code](https://github.com/vivaldi-rasyid/Samurai)) turns long videos into short clips with captions. It is based on [Cheat Clip PRO](https://github.com/galihjuansaputra/cheat-clip-pro) by Johansa Juansaputra. My part is the redesigned interface and the option to add an outro video.
 
+**Takar** ([code](https://github.com/vivaldi-rasyid/takar), [trailer](https://vivaldirasyid.vercel.app/en/#video-takar)) is the till and the books of a cafe, with QRIS payments through Midtrans. A forged payment notice is refused, one that arrives several times counts once, and one that never arrives is looked up. It runs on your own computer with practice payments, no real money, and the cafe is made up. It speaks Indonesian and English. Go, htmx, PostgreSQL, Docker.
+
 ## Tech stack
 
 Each badge opens a project where I used it.
@@ -44,7 +47,7 @@ Each badge opens a project where I used it.
 <a href="https://github.com/vivaldi-rasyid/rangkap"><img src="badges/typescript.svg" height="44" alt="TypeScript, used in Rangkap"></a>
 <a href="https://github.com/vivaldi-rasyid/Web-Intermediate"><img src="badges/javascript.svg" height="44" alt="JavaScript, used in a Dicoding course project"></a>
 <a href="https://github.com/vivaldi-rasyid/myruang/tree/main/mobile"><img src="badges/dart.svg" height="44" alt="Dart, used in MyRuang"></a>
-<a href="https://github.com/vivaldi-rasyid/SimpleFund-Tugas-Besar-Alpro-2"><img src="badges/go.svg" height="44" alt="Go, used in SimpleFund, a course project"></a>
+<a href="https://github.com/vivaldi-rasyid/takar"><img src="badges/go.svg" height="44" alt="Go, used in Takar"></a>
 <a href="https://github.com/vivaldi-rasyid/Tubes-STD-Restoran"><img src="badges/cpp.svg" height="44" alt="C++, used in a course project in a team of two"></a>
 <a href="https://github.com/vivaldi-rasyid/sepuh"><img src="badges/python.svg" height="44" alt="Python, used in Sepuh"></a>
 </p>
