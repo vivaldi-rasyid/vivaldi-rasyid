@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center">I'm Vivaldi Rasyid. I build web apps from the database up to the buttons. Ketuk, Talang and Rangkap are online, and each opens a demo without an account.</p>
+<p align="center">I'm Vivaldi Rasyid. I build web apps from the database up to the buttons. Sepuh, Ketuk, Talang and Rangkap are online, and each opens a demo without an account.</p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/mvivaldirasyid/"><img src="badges/linkedin.svg" height="44" alt="LinkedIn"></a>
@@ -13,12 +13,15 @@
 </p>
 
 <p>
+<a href="https://sepuhporto.vercel.app"><img src="posters/sepuh.svg" width="98.5%" alt="Sepuh shows who has been missing from the health check for older people. Opens the live demo."></a>
 <a href="https://ketukporto.vercel.app"><img src="posters/ketuk.svg" width="49%" alt="Ketuk finds local shops whose website is broken. Opens the live demo."></a>
 <a href="https://talangporto.vercel.app"><img src="posters/talang.svg" width="49%" alt="Talang splits every payment as it lands: tax, wages, yours. Opens the live demo."></a>
 <a href="https://rangkapporto.vercel.app"><img src="posters/rangkap.svg" width="98.5%" alt="Rangkap writes chores, money and shared bills in one go: one tick fills in all three sheets. Opens the live demo."></a>
 <a href="https://github.com/vivaldi-rasyid/myruang"><img src="posters/myruang.svg" width="49%" alt="MyRuang finds an empty room on campus. Opens the code."></a>
 <a href="https://github.com/vivaldi-rasyid/Samurai"><img src="posters/samurai.svg" width="49%" alt="Samurai cuts long videos into short clips. Opens the code."></a>
 </p>
+
+**Sepuh** ([demo](https://sepuhporto.vercel.app), [code](https://github.com/vivaldi-rasyid/sepuh)) keeps the monthly health checks of older people in a neighbourhood. Volunteers can write down a check without signal, and older people can fill in their own page. The database itself decides who may see whose record, and it writes down every time staff open one. The idea comes from community service I did in Cipamokolan, Bandung. It is not an official site, and everybody in it is made up. It speaks Indonesian and English. Vue, TypeScript, Python, FastAPI, PostgreSQL.
 
 **Ketuk** ([demo](https://ketukporto.vercel.app), [code](https://github.com/vivaldi-rasyid/ketuk)) checks the websites of local businesses and shows which ones are broken, with proof. A team can then win the job and deliver the repair together. Next.js, TypeScript, libSQL.
 
@@ -42,7 +45,7 @@ Each badge opens a project where I used it.
 <a href="https://github.com/vivaldi-rasyid/myruang/tree/main/mobile"><img src="badges/dart.svg" height="44" alt="Dart, used in MyRuang"></a>
 <a href="https://github.com/vivaldi-rasyid/SimpleFund-Tugas-Besar-Alpro-2"><img src="badges/go.svg" height="44" alt="Go, used in SimpleFund, a course project"></a>
 <a href="https://github.com/vivaldi-rasyid/Tubes-STD-Restoran"><img src="badges/cpp.svg" height="44" alt="C++, used in a course project in a team of two"></a>
-<a href="https://github.com/vivaldi-rasyid/Simple-To-do-list-Webapp"><img src="badges/python.svg" height="44" alt="Python, used in a to-do web app"></a>
+<a href="https://github.com/vivaldi-rasyid/sepuh"><img src="badges/python.svg" height="44" alt="Python, used in Sepuh"></a>
 </p>
 
 ### Web and mobile
@@ -51,6 +54,7 @@ Each badge opens a project where I used it.
 <a href="https://github.com/vivaldi-rasyid/talang"><img src="badges/react.svg" height="44" alt="React, used in Talang"></a>
 <a href="https://github.com/vivaldi-rasyid/ketuk"><img src="badges/nextjs.svg" height="44" alt="Next.js, used in Ketuk"></a>
 <a href="https://github.com/vivaldi-rasyid/rangkap"><img src="badges/sveltekit.svg" height="44" alt="SvelteKit, used in Rangkap"></a>
+<a href="https://github.com/vivaldi-rasyid/sepuh"><img src="badges/vue.svg" height="44" alt="Vue, used in Sepuh"></a>
 <a href="https://github.com/vivaldi-rasyid/myruang/tree/main/admin"><img src="badges/tailwind.svg" height="44" alt="Tailwind CSS, used in the MyRuang dashboard"></a>
 <a href="https://github.com/vivaldi-rasyid/myruang/tree/main/mobile"><img src="badges/flutter.svg" height="44" alt="Flutter, used in the MyRuang app"></a>
 </p>
@@ -61,6 +65,7 @@ Each badge opens a project where I used it.
 <a href="https://github.com/vivaldi-rasyid/talang"><img src="badges/nodejs.svg" height="44" alt="Node.js, used in Talang"></a>
 <a href="https://github.com/vivaldi-rasyid/talang"><img src="badges/express.svg" height="44" alt="Express, used in Talang"></a>
 <a href="https://github.com/vivaldi-rasyid/myruang/tree/main/backend"><img src="badges/fastify.svg" height="44" alt="Fastify, used in MyRuang"></a>
+<a href="https://github.com/vivaldi-rasyid/sepuh"><img src="badges/fastapi.svg" height="44" alt="FastAPI, used in Sepuh"></a>
 <a href="https://github.com/vivaldi-rasyid/myruang/tree/main/backend"><img src="badges/prisma.svg" height="44" alt="Prisma, used in MyRuang"></a>
 <a href="https://github.com/vivaldi-rasyid/myruang/tree/main/backend"><img src="badges/socketio.svg" height="44" alt="Socket.IO, used in MyRuang"></a>
 </p>
