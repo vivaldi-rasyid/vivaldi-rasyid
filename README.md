@@ -14,9 +14,9 @@
 </p>
 
 <p>
-<a href="https://sepuhporto.vercel.app"><img src="posters/sepuh.svg" width="98.5%" alt="Sepuh shows who has been missing from the health check for older people. Opens the live demo."></a>
+<a href="https://sepuhporto.vercel.app"><img src="posters/sepuh.svg" width="98.5%" alt="Sepuh keeps the monthly health checks of older people: a list of names, when each was last checked, and who is still to come. Opens the live demo."></a>
 <a href="https://ketukporto.vercel.app"><img src="posters/ketuk.svg" width="49%" alt="Ketuk finds local shops whose website is broken. Opens the live demo."></a>
-<a href="https://talangporto.vercel.app"><img src="posters/talang.svg" width="49%" alt="Talang splits every payment as it lands: tax, wages, yours. Opens the live demo."></a>
+<a href="https://talangporto.vercel.app"><img src="posters/talang.svg" width="49%" alt="Talang splits every payment as it lands: tax, wages, and the rest for the business. Opens the live demo."></a>
 <a href="https://rangkapporto.vercel.app"><img src="posters/rangkap.svg" width="98.5%" alt="Rangkap writes chores, money and shared bills in one go: one tick fills in all three sheets. Opens the live demo."></a>
 <a href="https://github.com/vivaldi-rasyid/myruang"><img src="posters/myruang.svg" width="49%" alt="MyRuang finds an empty room on campus. Opens the code."></a>
 <a href="https://github.com/vivaldi-rasyid/Samurai"><img src="posters/samurai.svg" width="49%" alt="Samurai cuts long videos into short clips. Opens the code."></a>
@@ -27,7 +27,7 @@
 
 **Ketuk** ([demo](https://ketukporto.vercel.app), [code](https://github.com/vivaldi-rasyid/ketuk)) checks the websites of local businesses and shows which ones are broken, with proof. A team can then win the job and deliver the repair together. Next.js, TypeScript, libSQL.
 
-**Talang** ([demo](https://talangporto.vercel.app), [code](https://github.com/vivaldi-rasyid/talang)) does invoices and crew pay for small trade businesses, on a double-entry ledger. One of its tests sends the same payment ten times at once and expects it to count once. MongoDB, Express, React, Node.js, Docker.
+**Talang** ([demo](https://talangporto.vercel.app), [code](https://github.com/vivaldi-rasyid/talang)) does invoices and wages for small trade businesses, like plumbers or electricians. Every payment is split into tax, wages, and the rest for the business, on a double-entry ledger. It speaks Indonesian, with prices in rupiah, and English. One of its tests sends the same payment ten times at once and expects it to count once. MongoDB, Express, React, Node.js, Docker.
 
 **Rangkap** ([demo](https://rangkapporto.vercel.app), [code](https://github.com/vivaldi-rasyid/rangkap)) does the chores, the money and the shared bills of a home on one pad. You write a job once, and when it's done, what it cost and who owes whom are filled in too. It speaks Indonesian and English. One of its tests plays out random house life and checks after every step that the balances still add up. SvelteKit, TypeScript, PostgreSQL.
 
